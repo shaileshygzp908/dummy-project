@@ -1,0 +1,109 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+<button id="addemp" class="btn btn-primary">Add Employee</button>
+<br />
+<table id="heading" class="table table-hover table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>password</th>
+            <th>Operation</th>
+        </tr>
+    </thead>
+    <tbody id="tableData"></tbody>
+</table>
+
+
+<div class="modal fade" id="employeeForm" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">Add Details</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" id="close2">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <!-- Name input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="name2">Name</label>
+                        <input type="text" id="name2" class="form-control" />
+                    </div>
+
+                    <!-- Email input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="email2">Email address</label>
+                        <input type="email" id="email2" class="form-control" />
+                    </div>
+
+                    <!-- password input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="password2">Password</label>
+                        <input type="password" id="password2" class="form-control" />
+                    </div>
+                </form>
+                
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal" id="close2">Close</button>
+                <button type="button" class="btn btn-primary" id="save2" onclick="Add()">Save changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="editForm" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">Add Details</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" id="close2">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="id3">Id</label>
+                        <input type="text" id="id3" class="form-control" disabled/>
+                    </div>
+                    <!-- Name input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="name3">Name</label>
+                        <input type="text" id="name3" class="form-control" />
+                    </div>
+
+                    <!-- Email input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="email3">Email address</label>
+                        <input type="email" id="email3" class="form-control" />
+                    </div>
+
+                    <!-- password input -->
+                    <div class="form-outline mb-4">
+                        <label class="form-label" for="password3">Password</label>
+                        <input type="password" id="password3" class="form-control" />
+                    </div>
+                </form>
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal" id="close3">Close</button>
+                <button type="button" class="btn btn-primary" id="save3" onclick="Update()">Update data</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/ajaxscript.js"></script>
+
